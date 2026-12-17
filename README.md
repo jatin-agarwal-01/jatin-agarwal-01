@@ -1,70 +1,292 @@
 <p align="center">
-  <img src="./assets/ai-profile-banner.svg" width="900" alt="Jatin Agarwal | AI Engineering · Python, LLM Agents, and RAG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Jatin%20Agarwal&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Flutter%20%7C%20Django%20%7C%20Agentic%20AI%20%7C%20AWS%20Certified%20%7C%20Data%20Engineer&descAlignY=51&descAlign=50" />
 </p>
 
 <p align="center">
-  <a href="https://jatinagarwal-builds.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6D43BB?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/jatin-agarwal-builds/"><img src="https://img.shields.io/badge/LinkedIn-0866C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:jatinagarwal825@gmail.com"><img src="https://img.shields.io/badge/Email-B23870?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <a href="https://leetcode.com/u/jatin_agarwal01/"><img src="https://img.shields.io/badge/LeetCode-F8C064?style=for-the-badge&amp;logo=leetcode&amp;logoColor=162035" alt="LeetCode" /></a>
+  <a href="https://www.linkedin.com/in/jatinagarwal001/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://jatin-agarwal-01.github.io/my-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/jatin_agarwal01/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" />
+  </a>
+  <a href="mailto:jatinagarwal825@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/jatin-agarwal-01">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
-## Profile
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jatin-agarwal-01&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/jatin-agarwal-01?label=Followers&style=social" alt="GitHub Followers" />
+</p>
 
-I’m a computer science student at KIET and a former AI Agent Intern at Cognio Labs. I build Python workflows that call tools, retrieve evidence, and hand uncertain cases to a human reviewer.
+---
 
-**Open to paid AI engineering internships** · Remote preferred, then hybrid · Ideally with a path to a pre-placement offer
+## 🙋‍♂️ About Me
 
-## ✦ Featured AI Projects
+```python
+class JatinAgarwal:
+    def __init__(self):
+        self.name        = "Jatin Agarwal"
+        self.role        = "Full Stack & Agentic AI Developer"
+        self.education   = "B.Tech | 3rd Year | 5th Semester (Expected graduation: 2028)"
+        self.email       = "jatinagarwal825@gmail.com"
+        self.location    = "India 🇮🇳"
 
-| Project | What I built |
-| :--- | :--- |
-| **[Task Triage Agent ↗](https://jatinagarwal-builds.vercel.app/#work)** | A Cognio Labs workflow that routes incoming tasks with typed tool calls, validates model outputs, and sends ambiguous cases for human review. **Case study** |
-| **[PDF Question Answering ↗](https://github.com/jatin-agarwal-01/Learning-AI-Agents/blob/main/AI%20Agents%20Formation/Rag_Agent2.py)** | A Python prototype with PDF chunking, Chroma retrieval, and a LangGraph workflow that can decline unsupported questions. **Source code** |
-| **[AI Agents Hub ↗](https://github.com/jatin-agarwal-01/Learning-AI-Agents/blob/main/agent_hub_streamlit.py)** | A Streamlit playground for LangChain and LangGraph experiments in tool use, document drafting, and conversation memory. **Source code** |
+    @property
+    def current_focus(self):
+        return [
+            "📱 Building cross-platform apps with Flutter",
+            "⚙️  Scalable backend APIs with Django & Django REST",
+            "🤖 Designing Agentic AI workflows & LLM integrations",
+            "☁️  Cloud architecture on AWS (Certified!)",
+            "📊 Data Engineering pipelines & analytics",
+        ]
 
-## ⚡ Technical Skills
+    def fun_fact(self):
+        return "I debug by explaining my code to a rubber duck 🦆"
+```
 
-**AI & automation**  
-![Python](https://img.shields.io/badge/Python-24618F?logo=python&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-5542A6)
-![LangChain](https://img.shields.io/badge/LangChain-13695E?logo=langchain&logoColor=white)
-![Chroma](https://img.shields.io/badge/Chroma-8B438F)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-544B77)
-![Streamlit](https://img.shields.io/badge/Streamlit-BD3448?logo=streamlit&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-C0446A?logo=n8n&logoColor=white)
+---
 
-**Data, cloud & application development**  
-![SQL](https://img.shields.io/badge/SQL-245B88)
-![Pandas](https://img.shields.io/badge/Pandas-492C88?logo=pandas&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-9A4B00)
-![React](https://img.shields.io/badge/React-155D72?logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-2863AD?logo=typescript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-8042AC?logo=kotlin&logoColor=white)
+## 🛠️ Tech Stack
 
-## ▸ Experience
+### 📱 Mobile Development
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+</p>
 
-**AI Agent Intern · Cognio Labs** | Jun–Aug 2026  
-Built a Python task-triage workflow with output validation and an escalation path for uncertain cases.
+### 🔧 Backend Development
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django%20REST-ff1709?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" />
+</p>
 
-**Android App Development Intern · SyntecXHub** | Jun–Jul 2026  
-Built Android features in Kotlin. See the [ToDo app](https://github.com/jatin-agarwal-01/ToDoListApp) for reminders, search, and task tracking.
+### 🌐 Frontend Development
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+</p>
 
-## ◈ Education & Certifications
+### 🤖 Agentic AI & LLMs
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/CrewAI-6366f1?style=for-the-badge&logoColor=white" />
+</p>
 
-**B.Tech, Computer Science** · KIET Deemed to be University  
-**AWS Certified Cloud Practitioner** · **AWS Certified Data Engineer – Associate** · [View credentials](https://jatinagarwal-builds.vercel.app/#certificates)
+### 📊 Data Engineering
+<p>
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+</p>
 
-## ▦ Contributions & Coding Profiles
+### 🗄️ Databases
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white" />
+</p>
 
-### GitHub contribution heatmap
+### ☁️ Cloud & DevOps
+<p>
+  <img src="https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+</p>
 
-[![GitHub contributions over the past year for jatin-agarwal-01](https://ghchart.rshah.org/8967e8/jatin-agarwal-01)](https://github.com/jatin-agarwal-01#contributions)
+---
 
-### LeetCode
+## 🚀 Featured Projects
 
-**[@jatin_agarwal01 on LeetCode](https://leetcode.com/u/jatin_agarwal01/)**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Personal Portfolio</h3>
+      <p>A responsive developer portfolio showcasing projects, skills, and contact information with a clean modern UI.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+      </p>
+      <a href="https://jatin-agarwal-01.github.io/my-portfolio/">🔗 Live Demo</a> • <a href="https://github.com/jatin-agarwal-01/my-portfolio">📁 Repo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍔 Prep-Bite</h3>
+      <p>A food prep & meal planning application designed to streamline cooking workflows and ingredient management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" />
+        <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" />
+      </p>
+      <a href="https://github.com/jatin-agarwal-01/Prep-Bite">📁 Repo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 Campus Event Management</h3>
+      <p>A full-stack platform for managing, discovering, and registering for college events with role-based access.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-005C84?style=flat&logo=mysql&logoColor=white" />
+      </p>
+      <a href="https://github.com/jatin-agarwal-01">📁 Repo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Agentic AI Projects</h3>
+      <p>Exploring autonomous agent workflows with LLM integrations, tool-use, and multi-agent orchestration systems.</p>
+      <p>
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+      </p>
+      <a href="https://github.com/jatin-agarwal-01">📁 Repo</a>
+    </td>
+  </tr>
+</table>
 
-[![LeetCode problem-solving stats for jatin_agarwal01](https://leetcard.jacoblin.cool/jatin_agarwal01?theme=dark)](https://leetcode.com/u/jatin_agarwal01/)
+---
 
-**More code:** [Portfolio source](https://github.com/jatin-agarwal-01/jatinagarwal-builds) · [DSA Solutions](https://github.com/jatin-agarwal-01/DSA-Solutions)
+## 🎓 Education
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│      B.Tech (Computer Science)                              │
+│      3rd Year | 5th Semester                                │
+│      Expected Graduation: 2028                             │
+│      India                                                  │
+└─────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 🏆 Certifications & Achievements
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" /><br/>
+      <b>AWS Certified</b><br/>Cloud Practitioner
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/AWS-Data%20Engineer%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" /><br/>
+      <b>AWS Certified</b><br/>Data Engineer – Associate
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/LeetCode-312%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /><br/>
+      <b>LeetCode</b><br/>312+ Problems Solved
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      🏅 100 Days Badge 2025
+    </td>
+    <td align="center">
+      🏅 50 Days Badge
+    </td>
+    <td align="center">
+      💪 Strong in DP, Backtracking, Arrays
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 LeetCode Stats
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/jatin_agarwal01?theme=dark&font=Nunito&ext=heatmap" alt="LeetCode Stats" />
+</p>
+
+| Metric | Value |
+|--------|-------|
+| ✅ Problems Solved | 312+ |
+| 🏅 Badges | 3 (100 Days 2025, 50 Days, more) |
+| 💡 Top Skills | DP · Backtracking · Math · Arrays · Strings |
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=jatin-agarwal-01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=jatin-agarwal-01&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jatin-agarwal-01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jatin-agarwal-01/jatin-agarwal-01/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</p>
+
+> ⚙️ To enable the snake animation, add a GitHub Actions workflow to your profile repo. [See guide →](https://github.com/Platane/snk)
+
+---
+
+## 🎯 Coding Activity
+
+<!--START_SECTION:waka-->
+> 📌 Connect WakaTime to auto-populate language activity here.
+<!--END_SECTION:waka-->
+
+---
+
+## 💬 Random Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jatinagarwal001/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:jatinagarwal825@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Mail%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/jatin_agarwal01/">
+    <img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="https://jatin-agarwal-01.github.io/my-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=todoist&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>I am seeking paid internships, prioritizing opportunities with a pre-placement offer (PPO). Remote work is my first preference, followed by hybrid work. Contact me by email or LinkedIn.</i>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+</p>
