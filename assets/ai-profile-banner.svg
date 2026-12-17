@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 244" width="900" height="244" role="img" aria-labelledby="title desc">
+  <title id="title">Jatin Agarwal | Applied AI Engineering</title>
+  <desc id="desc">Python, LLM agents, and retrieval. A violet, pink, and cyan network pulses on a dark background.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101330"/><stop offset=".58" stop-color="#151332"/><stop offset="1" stop-color="#211644"/>
+    </linearGradient>
+    <linearGradient id="accent"><stop stop-color="#7cf9ed"/><stop offset=".5" stop-color="#b699ff"/><stop offset="1" stop-color="#ff94c4"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#b9b4ff" stroke-opacity=".14"/></pattern>
+    <radialGradient id="halo"><stop stop-color="#9f64ff" stop-opacity=".45"/><stop offset="1" stop-color="#9f64ff" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="898" height="242" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .signal { animation: flow 4s linear infinite; }
+    .pulse { animation: pulse 2.8s ease-in-out infinite alternate; }
+    .delay { animation-delay: -1.4s; }
+    @keyframes flow { to { stroke-dashoffset: -48; } }
+    @keyframes pulse { from { opacity: .38; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .signal, .pulse { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="244" fill="url(#bg)"/>
+    <path d="M542 244 672 0h228v244z" fill="url(#grid)"/>
+    <ellipse cx="749" cy="124" rx="152" ry="133" fill="url(#halo)"/>
+    <g fill="none" stroke="#8472c1" stroke-width="1.5">
+      <path d="M621 122 687 61 753 122 819 61 869 122 819 183 753 122 687 183Z"/>
+      <path d="M687 61h132m-132 122h132M621 122h248M687 61v122M819 61v122" stroke-opacity=".48"/>
+    </g>
+    <g fill="none" stroke="url(#accent)" stroke-width="2" stroke-dasharray="7 17" class="signal">
+      <path d="M621 122 687 61 753 122 819 183 869 122"/>
+      <path d="M621 122 687 183 753 122 819 61 869 122"/>
+    </g>
+    <g fill="#7cf9ed">
+      <circle cx="621" cy="122" r="5" class="pulse"/><circle cx="687" cy="61" r="4"/>
+      <circle cx="687" cy="183" r="5" class="pulse delay"/>
+    </g>
+    <g fill="#ff94c4">
+      <circle cx="869" cy="122" r="5" class="pulse delay"/><circle cx="819" cy="183" r="4"/>
+      <circle cx="819" cy="61" r="5" class="pulse"/>
+    </g>
+    <circle cx="753" cy="122" r="19" fill="#171b38" stroke="#b699ff" stroke-width="1.5" class="pulse"/>
+    <circle cx="753" cy="122" r="7" fill="#f4edff"/>
+    <g font-family="system-ui, -apple-system, sans-serif">
+      <text x="48" y="57" fill="#7cf9ed" font-size="20" font-weight="700" letter-spacing="2">AI ENGINEERING</text>
+      <text x="45" y="132" fill="#f8f5ff" font-size="67" font-weight="750">Jatin Agarwal</text>
+      <text x="49" y="176" fill="#d6ccfa" font-size="24">Python  /  LLM Agents  /  RAG</text>
+    </g>
+    <rect x="49" y="202" width="364" height="4" rx="2" fill="url(#accent)"/>
+  </g>
+  <rect x="1" y="1" width="898" height="242" rx="22" fill="none" stroke="#8c78c9" stroke-width="1.5"/>
+</svg>
