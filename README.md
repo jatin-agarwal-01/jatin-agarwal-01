@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Jatin%20Agarwal&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Flutter%20%7C%20Django%20%7C%20Agentic%20AI%20%7C%20AWS%20Certified%20%7C%20Data%20Engineer&descAlignY=51&descAlign=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Jatin%20Agarwal&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Engineering%20%7C%20Python%20%7C%20LLM%20Agents%20%7C%20RAG%20%7C%20AWS&descAlignY=51&descAlign=50" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jatinagarwal001/">
+  <a href="https://www.linkedin.com/in/jatin-agarwal-builds/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://jatin-agarwal-01.github.io/my-portfolio/">
+  <a href="https://jatinagarwal-builds.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" />
   </a>
   <a href="https://leetcode.com/u/jatin_agarwal01/">
@@ -33,19 +33,19 @@
 class JatinAgarwal:
     def __init__(self):
         self.name        = "Jatin Agarwal"
-        self.role        = "Full Stack & Agentic AI Developer"
-        self.education   = "B.Tech | 3rd Year | 5th Semester (Expected graduation: 2028)"
+        self.role        = "Applied AI Engineering | Python & LLM Agents"
+        self.education   = "B.Tech in Computer Science at KIET (Expected graduation: 2028)"
         self.email       = "jatinagarwal825@gmail.com"
         self.location    = "India 🇮🇳"
 
     @property
     def current_focus(self):
         return [
-            "📱 Building cross-platform apps with Flutter",
-            "⚙️  Scalable backend APIs with Django & Django REST",
-            "🤖 Designing Agentic AI workflows & LLM integrations",
-            "☁️  Cloud architecture on AWS (Certified!)",
-            "📊 Data Engineering pipelines & analytics",
+            "🤖 Building Python agents with LangChain and LangGraph",
+            "🧠 Building document Q&A with Chroma and retrieval-augmented generation",
+            "🛠️ Designing tool calls, output validation, and human review paths",
+            "⚙️  Connecting LLMs to workflows with n8n",
+            "📊 Learning to evaluate retrieval quality, grounded answers, and abstentions",
         ]
 
     def fun_fact(self):
@@ -83,8 +83,8 @@ class JatinAgarwal:
 <p>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/CrewAI-6366f1?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-6366F1?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Chroma-FF4470?style=for-the-badge&logoColor=white" />
 </p>
 
 ### 📊 Data Engineering
@@ -120,46 +120,46 @@ class JatinAgarwal:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 Personal Portfolio</h3>
-      <p>A responsive developer portfolio showcasing projects, skills, and contact information with a clean modern UI.</p>
+      <h3>🧭 AI Task Triage Agent</h3>
+      <p>At Cognio Labs, I built a Python workflow that sorts incoming tasks, validates model outputs, and sends ambiguous cases to a human reviewer.</p>
       <p>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tool%20Calling-412991?style=flat" />
+        <img src="https://img.shields.io/badge/Human%20Review-2C7A7B?style=flat" />
       </p>
-      <a href="https://jatin-agarwal-01.github.io/my-portfolio/">🔗 Live Demo</a> • <a href="https://github.com/jatin-agarwal-01/my-portfolio">📁 Repo</a>
+      <a href="https://jatinagarwal-builds.vercel.app/#work">🔗 Case Study</a> • <a href="https://jatinagarwal-builds.vercel.app/#experience">💼 Internship</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🍔 Prep-Bite</h3>
-      <p>A food prep & meal planning application designed to streamline cooking workflows and ingredient management.</p>
+      <h3>🤖 AI Agents Hub</h3>
+      <p>A Streamlit playground for LangChain and LangGraph experiments with tool use, document drafting, and conversation memory.</p>
       <p>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" />
+        <img src="https://img.shields.io/badge/LangGraph-6366F1?style=flat" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
       </p>
-      <a href="https://github.com/jatin-agarwal-01/Prep-Bite">📁 Repo</a>
+      <a href="https://github.com/jatin-agarwal-01/Learning-AI-Agents">📁 Repo</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎓 Campus Event Management</h3>
-      <p>A full-stack platform for managing, discovering, and registering for college events with role-based access.</p>
+      <h3>📄 PDF Question Answering</h3>
+      <p>A Python RAG prototype that chunks PDF text, retrieves relevant passages with Chroma, and can decline questions it cannot ground in the document.</p>
       <p>
-        <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" />
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-005C84?style=flat&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Chroma-FF4470?style=flat" />
+        <img src="https://img.shields.io/badge/RAG-5249B1?style=flat" />
       </p>
-      <a href="https://github.com/jatin-agarwal-01">📁 Repo</a>
+      <a href="https://github.com/jatin-agarwal-01/Learning-AI-Agents/blob/main/AI%20Agents%20Formation/Rag_Agent2.py">📁 Source Code</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 Agentic AI Projects</h3>
-      <p>Exploring autonomous agent workflows with LLM integrations, tool-use, and multi-agent orchestration systems.</p>
+      <h3>🌐 AI Engineering Portfolio</h3>
+      <p>My project case studies and internship experience in one React and TypeScript site, with links to selected public repositories.</p>
       <p>
-        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" />
-        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" />
       </p>
-      <a href="https://github.com/jatin-agarwal-01">📁 Repo</a>
+      <a href="https://github.com/jatin-agarwal-01/jatinagarwal-builds">📁 Repo</a>
     </td>
   </tr>
 </table>
@@ -267,7 +267,7 @@ class JatinAgarwal:
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jatinagarwal001/">
+  <a href="https://www.linkedin.com/in/jatin-agarwal-builds/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:jatinagarwal825@gmail.com">
@@ -276,13 +276,13 @@ class JatinAgarwal:
   <a href="https://leetcode.com/u/jatin_agarwal01/">
     <img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
-  <a href="https://jatin-agarwal-01.github.io/my-portfolio/">
+  <a href="https://jatinagarwal-builds.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=todoist&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <i>I am seeking paid internships, prioritizing opportunities with a pre-placement offer (PPO). Remote work is my first preference, followed by hybrid work. Contact me by email or LinkedIn.</i>
+  <i>I’m looking for paid AI engineering internships in LLM agents, retrieval, or workflow automation, ideally with a path to a pre-placement offer (PPO). Remote is my first preference, followed by hybrid.</i>
 </p>
 
 ---
