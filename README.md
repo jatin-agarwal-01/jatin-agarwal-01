@@ -55,4 +55,16 @@ Built Android features in Kotlin. See the [ToDo app](https://github.com/jatin-ag
 **B.Tech, Computer Science** · KIET Deemed to be University  
 **AWS Certified Cloud Practitioner** · **AWS Certified Data Engineer – Associate** · [View credentials](https://jatinagarwal-builds.vercel.app/#certificates)
 
+## ▦ Contributions & Coding Profiles
+
+### GitHub contribution heatmap
+
+[![GitHub contributions over the past year for jatin-agarwal-01](https://ghchart.rshah.org/8967e8/jatin-agarwal-01)](https://github.com/jatin-agarwal-01#contributions)
+
+### LeetCode
+
+**[@jatin_agarwal01 on LeetCode](https://leetcode.com/u/jatin_agarwal01/)**
+
+[![LeetCode problem-solving stats for jatin_agarwal01](https://leetcard.jacoblin.cool/jatin_agarwal01?theme=dark)](https://leetcode.com/u/jatin_agarwal01/)
+
 **More code:** [Portfolio source](https://github.com/jatin-agarwal-01/jatinagarwal-builds) · [DSA Solutions](https://github.com/jatin-agarwal-01/DSA-Solutions)
